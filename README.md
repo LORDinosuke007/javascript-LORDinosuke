@@ -1,2 +1,2 @@
-# javascript-LORDinosuke
+# javascript-NawaleJay
 Practice of Javascript code
